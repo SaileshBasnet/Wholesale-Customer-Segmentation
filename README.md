@@ -118,12 +118,10 @@ Wholesale-Customer-Segmentation/
 ├── data/
 │   └── README.md
 ├── notebooks/
-│   └── wholesale_customer_segmentation.ipynb
-└── reports/
-    └── README.md
+    └── wholesale_customer_segmentation.ipynb
 ```
 
-The notebook contains the analysis, code, evaluation and visualisations. The dataset is not included; see `data/README.md` for its source and placement instructions.
+The notebook `notebooks/wholesale_customer_segmentation.ipynb` contains the analysis, code, evaluation and visualisations. The dataset is not included; see `data/README.md` for its source and placement instructions.
 
 ## Limitations
 
